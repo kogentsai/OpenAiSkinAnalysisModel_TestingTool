@@ -20,3 +20,5 @@ results/*
 ffhq-wrinkle-dataset/wrinkle-env/
 ffhq-wrinkle-dataset/**/__pycache__/
 ffhq-wrinkle-dataset/**/*.pyc
+
+facial-skin-acne-pigmentation-pores-wrinkles.zip
