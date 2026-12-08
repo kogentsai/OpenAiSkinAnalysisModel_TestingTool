@@ -1,0 +1,14 @@
+Open your CMD terminal in:
+```
+C:\Users\lenovo\skin-analysis-test
+```
+Run this command:
+```
+venv\Scripts\activate.bat
+```
+Expected result
+Your terminal should look something like this:
+```
+(venv) C:\Users\lenovo\skin-analysis-test>
+```
+Run this command and send me a screenshot or the terminal output. Then I'll give you Step 2.

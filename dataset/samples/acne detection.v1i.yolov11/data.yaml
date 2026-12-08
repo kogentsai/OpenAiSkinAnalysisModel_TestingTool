@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 5
+names: ['blackhead', 'nodule', 'papule', 'pustule', 'whitehead']
+
+roboflow:
+  workspace: salpin-rm4b4
+  project: acne-detection-e97ja
+  version: 1
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/salpin-rm4b4/acne-detection-e97ja/dataset/1

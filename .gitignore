@@ -1,0 +1,18 @@
+# Secrets
+.env
+
+# Python
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Face photos are personal data - keep them out of git
+dataset/**/*.jpg
+dataset/**/*.jpeg
+dataset/**/*.png
+dataset/**/*.webp
+
+# Generated output
+results/*
+!results/.gitkeep

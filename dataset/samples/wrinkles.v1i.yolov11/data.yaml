@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 1
+names: ['wrinkles']
+
+roboflow:
+  workspace: deep-learning-3fsrj
+  project: wrinkles-79rrf
+  version: 1
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/deep-learning-3fsrj/wrinkles-79rrf/dataset/1
